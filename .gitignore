@@ -1,32 +1,90 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+.yarn/versions
 
-# Test binary, built with `go test -c`
-*.test
+# compiled output
+*dist
+/tmp
+/out-tsc
+.nyc_output
+.coverage
+.swc
 
-# Code coverage profiles and other test artifacts
-*.out
-coverage.*
-*.coverprofile
-profile.cov
+# dependencies
+node_modules
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+# IDEs and editors
+**/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
 
-# Go workspace file
-go.work
-go.work.sum
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.template.json
+!.vscode/launch.template.json
+!.vscode/extensions.json
 
-# env file
-.env
+# misc
+/.sass-cache
+/connect.lock
+coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+.pnpm-debug.log
+/typings
+tsconfig.tsbuildinfo
 
-# Editor/IDE
-# .idea/
-# .vscode/
+# System Files
+.DS_Store
+Thumbs.db
+
+# env
+*.env.local
+*.local.env
+.history
+
+.next
+.vercel
+out/
+storybook-static
+
+test-results
+playwright-report
+playwright/.cache
+download
+
+# Cache
+.eslintcache
+next-env.d.ts
+.rollup.cache
+
+# Rust
+target
+*.node
+tsconfig.node.tsbuildinfo
+lib
+affine.db
+apps/web/next-routes.conf
+.nx
+
+packages/frontend/templates/edgeless
+packages/frontend/core/public/static/templates
+
+# script
+af
+af.cmd
+*.resolved
+
+# playwright
+storageState.json
